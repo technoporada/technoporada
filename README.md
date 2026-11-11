@@ -1,7 +1,4 @@
 
-i chuj sprawdza sie
-
-
 
 ### 🔐 Philosophy
 
