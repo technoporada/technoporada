@@ -11,23 +11,31 @@
 
 ### `> whoami`
 
-**Security Engineer · Chaos Architect · OSINT Enthusiast**
+**Security Engineer · Builder · OSINT Enthusiast**
 
-Building tools that break things — so you know how to fix them.
+Buduję narzędzia, katalogi i automaty, które pomagają zrozumieć chaos — i ogarnąć go po swojemu.
 
-[![GitHub](https://img.shields.io/badge/-technoporada-181717?style=flat-square&logo=github)](https://github.com/technoporada)
-[![Portfolio](https://img.shields.io/badge/-portfolio-00ff41?style=flat-square&logo=matrix&logoColor=00ff41)](https://technoporada.github.io)
+[![GitHub](https://img.shields.io/badge/-twojlogin-181717?style=flat-square&logo=github)](https://github.com/twojlogin)
+[![Active profile](https://img.shields.io/badge/-active%20account%3A%20twojlogin-00ff41?style=flat-square&logo=github&logoColor=181717)](https://github.com/twojlogin)
 
 </div>
 
 ---
 
-### 🔥 Flagship Projects
+### 📌 Gdzie teraz jestem
+
+- **Aktywne konto:** [@twojlogin](https://github.com/twojlogin)
+- To repo zostaje jako ślad starszej tożsamości/projektów `technoporada`.
+- Najświeższe rzeczy, aktualny kod i dalszy rozwój projektów znajdziesz głównie na profilu `twojlogin`.
+
+---
+
+### 🔥 Wybrane projekty
 
 | Project | Description | Status |
 |---------|-------------|--------|
-| [**Unified Chaos Platform**](https://github.com/technoporada/unified-chaos-platform) | 10-module security testing suite — cyberpunk dashboard, WebSocket terminal | `v1.0` 🔥 |
-| [**Awesome Core**](https://github.com/technoporada/awesome-core) | Offline tool manager — 234k tools from 2k awesome lists. CLI / TUI / Web | `v2.0` 🔥 |
+| [**Awesome Core**](https://github.com/twojlogin/awesome-core) | Offline-first katalog narzędzi z awesome list. CLI / TUI / Web / MCP, PyPI, MCP Registry | `active` 🔥 |
+| [**Unified Chaos Platform**](https://github.com/technoporada/unified-chaos-platform) | 10-module security testing suite — cyberpunk dashboard, WebSocket terminal | `legacy/public` |
 | [**WindowsToolkit-Pro**](https://github.com/technoporada/WindowsToolkit-Pro) | PowerShell scripts for Windows optimization, security, and setup | `public` |
 | [**security-rocket**](https://github.com/technoporada/security-rocket) | Linux hardening in pure bash — SSH/UFW/AppArmor/sysctl/AIDE | `public` |
 | [**Zofia TTS**](https://github.com/technoporada/Zofia_TTS_assistant) | Polish voice assistant — Ollama, TTS/STT, local AI | `public` |
@@ -41,7 +49,7 @@ Languages:  Python · Bash · PowerShell · JavaScript · TypeScript
 Frameworks: FastAPI · WebSockets · xterm.js · Gradio · Flask
 Security:   Penetration Testing · OSINT · Network Analysis
 Tools:      Git · Docker · Linux · Nmap · Wireshark
-AI:         Ollama · LLM Integration · TTS/STT
+AI:         Ollama · LLM Integration · TTS/STT · MCP
 ```
 
 ---
@@ -50,9 +58,9 @@ AI:         Ollama · LLM Integration · TTS/STT
 
 <div align="center">
 
-![technoporada's github stats](https://github-readme-stats.vercel.app/api?username=technoporada&show_icons=true&theme=matrix&bg_color=050805&title_color=00ff41&icon_color=00ff41&text_color=c8ffd0&border_color=123a18&hide=contribs)
+![twojlogin's github stats](https://github-readme-stats.vercel.app/api?username=twojlogin&show_icons=true&theme=matrix&bg_color=050805&title_color=00ff41&icon_color=00ff41&text_color=c8ffd0&border_color=123a18&hide=contribs)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=technoporada&layout=compact&theme=matrix&bg_color=050805&title_color=00ff41&text_color=c8ffd0&border_color=123a18)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=twojlogin&layout=compact&theme=matrix&bg_color=050805&title_color=00ff41&text_color=c8ffd0&border_color=123a18)
 
 </div>
 
@@ -62,14 +70,12 @@ AI:         Ollama · LLM Integration · TTS/STT
 
 > *"Prawdziwy kod nie jest pisany, lecz odkrywany."*
 
-Every tool I build has one purpose: **make the invisible visible** — whether it's hidden network traffic, leaked credentials, or a vulnerability no one bothered to check.
-
-**Ethical use only.** Test your own systems. Learn. Share knowledge. Don't be a dick.
+Build useful things. Make the invisible visible. Test your own systems. Learn. Share knowledge. Don't be a dick.
 
 ---
 
 <div align="center">
 
-*Built with passion for network security & open source* 🚀
+*Built with passion for security, tooling & open source* 🚀
 
 </div>
