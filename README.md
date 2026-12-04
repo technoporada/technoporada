@@ -35,6 +35,11 @@ Buduję narzędzia, katalogi i automaty, które pomagają zrozumieć chaos — i
 | Project | Description | Status |
 |---------|-------------|--------|
 | [**Awesome Core**](https://github.com/twojlogin/awesome-core) | Offline-first katalog narzędzi z awesome list. CLI / TUI / Web / MCP, PyPI, MCP Registry | `active` 🔥 |
+| [**MailHunterPro**](https://github.com/twojlogin/MailHunterPro) | Local-first analizator phishingu e-mail: nagłówki, ukryta treść, trackery, spoofing marek, IOC | `active` |
+| [**matrixhunt-ultimate**](https://github.com/twojlogin/matrixhunt-ultimate) | Local-first web app do darmowych ofert gier: scrapery, dashboard, proxy, API | `active` |
+| [**ROZDANIA**](https://github.com/twojlogin/ROZDANIA) | Agregator giveawayów i darmowych paczek (archive.org, Epic, IndieGala, GamerPower), zero zewnętrznych zależności | `active` |
+| [**Cyber Sygnal**](https://github.com/technoporada/cyber-sygnal) | Lekki, lokalny agregator RSS o cyberbezpieczeństwie z filtrowaniem i polskim lektorem | `public` |
+| [**arek-bootstrap**](https://github.com/technoporada/arek-bootstrap) | Bootstrap script — quick dev environment setup | `public` |
 | [**Unified Chaos Platform**](https://github.com/technoporada/unified-chaos-platform) | 10-module security testing suite — cyberpunk dashboard, WebSocket terminal | `legacy/public` |
 | [**WindowsToolkit-Pro**](https://github.com/technoporada/WindowsToolkit-Pro) | PowerShell scripts for Windows optimization, security, and setup | `public` |
 | [**security-rocket**](https://github.com/technoporada/security-rocket) | Linux hardening in pure bash — SSH/UFW/AppArmor/sysctl/AIDE | `public` |
